@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>teste visualização cesium</title>
+
+    <!-- Include the CesiumJS JavaScript and CSS files -->
+    <script src="/Cesium/Build/Cesium/Cesium.js"></script>
+    <link href="/Cesium/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+    <style>
+        html,body, #cesisumContainer{
+            width:100%;
+            height:100%;
+            margin:0;
+            padding:0;
+            overflow:hidden;
+        }
+    </style>
+
+</head>
+<body>
+<div id="cesiumContainer"></div>
+<!--Disable Cesium Ion Key at app.js or enable if necessary-->
+<script src="ViewCesium.js"></script>
+</body>
+</html>
